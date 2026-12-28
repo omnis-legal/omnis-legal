@@ -5,52 +5,206 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Politique de confidentialité — OMNIS</title>
   <style>
-    body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.6; }
-    h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
-    p { margin: 12px 0; } a { color: #007AFF; }
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px 40px; color: #1a1a1a; background: #fff; line-height: 1.6; }
+    h1 { font-size: 28px; line-height: 1.25; margin-bottom: 4px; }
+    h2 { font-size: 20px; line-height: 1.3; margin-top: 36px; }
+    p, ul, ol { margin: 12px 0; }
+    li { margin: 6px 0; }
+    a { color: #b45f10; }
+    .date { color: #666; margin-top: 0; }
+    .tableau { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { border-bottom: 1px solid #ddd; padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 15px; }
+    footer a { margin-right: 18px; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #eee; background: #0b1018; }
+      a { color: #f4982f; }
+      .date { color: #aaa; }
+      th, td, footer { border-color: #333; }
+    }
   </style>
 </head>
 <body>
   <h1>Politique de confidentialité</h1>
-  <p><strong>Dernière mise à jour : [DATE]</strong></p>
+  <p class="date">Dernière mise à jour : 28 décembre 2026 · Version&nbsp;1.3</p>
 
-  <h2>1. Qui sommes-nous ?</h2>
-  <p>OMNIS est une application éducative éditée par [TON NOM / NOM DE TA SOCIÉTÉ], [ADRESSE], [EMAIL DE CONTACT].</p>
-
-  <h2>2. Données collectées</h2>
-  <p>Nous collectons les données suivantes :</p>
+  <h2>1. Responsable du traitement</h2>
   <ul>
-    <li>Adresse email (lors de la création de compte)</li>
-    <li>Données de progression pédagogique (leçons complétées, score, streak)</li>
-    <li>Données d'achat (via Apple App Store / RevenueCat — nous ne stockons pas de données bancaires)</li>
-    <li>Données d'utilisation anonymisées à des fins d'amélioration de l'app</li>
+  <li>Nom : Antoine Léonard, sous le nom commercial « Omnis »</li>
+  <li>Statut juridique : Entreprise individuelle (personne physique), indépendant à titre complémentaire — Belgique</li>
+  <li>Adresse : Avenue du Camp 78, 5100 Jambes, Belgique</li>
+  <li>Numéro d'entreprise (BCE) : 1047.018.493</li>
+  <li>Email de contact : <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></li>
   </ul>
-
-  <h2>3. Finalités du traitement</h2>
-  <p>Ces données sont utilisées pour : gérer votre compte, sauvegarder votre progression, traiter vos achats, vous envoyer des notifications si vous y avez consenti, et améliorer l'application.</p>
-
-  <h2>4. Partage des données</h2>
-  <p>Vos données peuvent être partagées avec :</p>
+  <h2>2. Public concerné — usage familial</h2>
+  <p>OMNIS s'adresse à toute la famille. Un contrôle de l'âge est effectué à la création du compte.</p>
   <ul>
-    <li><strong>Firebase (Google)</strong> — stockage et authentification</li>
-    <li><strong>RevenueCat</strong> — gestion des abonnements</li>
-    <li><strong>Google AdMob</strong> — publicités (uniquement pour les comptes non premium, avec votre consentement)</li>
+  <li><strong>16 ans et plus</strong> : l'inscription est libre.</li>
+  <li><strong>Moins de 16 ans</strong> : l'enfant peut créer son propre compte, mais l'application reste limitée au
+    didacticiel tant qu'un parent ou responsable légal n'a pas donné son accord (voir section 6).</li>
+  <li><strong>Profils enfants d'un compte famille</strong> : ils sont créés et gérés par le titulaire du compte
+    (parent ou responsable légal), sous sa responsabilité.</li>
   </ul>
-  <p>Nous ne vendons jamais vos données à des tiers.</p>
+  <p>Quand un enfant crée son propre compte, nous ne lui demandons que ce qu'il faut pour le créer : un
+  prénom ou un pseudo, sa date de naissance, un mot de passe et l'adresse e-mail d'un parent. Dans un
+  compte famille, les informations d'un profil enfant (prénom, date de naissance, avatar, progression)
+  sont <strong>renseignées et gérées par le titulaire du compte adulte</strong>. Un contrôle parental (code PIN)
+  permet au titulaire de restreindre l'accès aux réglages et à la gestion du foyer.</p>
+  <h2>3. Données que nous traitons</h2>
+  <ul>
+  <li><strong>Données de compte</strong> : identifiant technique (UID), adresse e-mail, prénom / pseudo, date de
+    naissance, fournisseur de connexion (e-mail, Apple, Google).</li>
+  <li><strong>Données de profil</strong> (par membre du foyer) : prénom, date de naissance, avatar, code PIN de
+    profil (stocké <strong>haché</strong>, jamais en clair), préférences.</li>
+  <li><strong>Données d'usage pédagogique</strong> : progression, leçons lancées/terminées, scores, XP, vies, série,
+    langue, classement hebdomadaire.</li>
+  <li><strong>Données des jeux à plusieurs</strong> (forêt et duel) : pendant une partie, les autres joueurs voient
+    votre <strong>pseudo</strong> (ou votre prénom si vous n'avez pas choisi de pseudo), votre <strong>personnage</strong>, les
+    cours joués et les points. Ils ne voient ni votre âge ni votre adresse e-mail, et les joueurs ne
+    peuvent pas s'écrire. Votre dernier duel est enregistré : il peut être proposé à un autre joueur
+    quand personne n'est disponible.</li>
+  <li><strong>Données techniques</strong> : informations d'appareil, journaux d'erreurs et de plantage.</li>
+  <li><strong>Données de l'accord parental</strong> (moins de 16 ans) : adresse e-mail du parent, date de la demande
+    et réponse (accepté ou refusé). Le lien envoyé au parent n'est conservé que sous forme d'empreinte.</li>
+  <li><strong>Comptes sans adresse e-mail</strong> (moins de 16 ans) : le pseudo sert d'identifiant de connexion ;
+    aucune adresse e-mail de l'enfant n'est demandée.</li>
+  <li><strong>Données de consentement</strong> : choix relatifs à la mesure d'audience, à la publicité et aux
+    notifications, avec horodatage et version des documents acceptés.</li>
+  <li><strong>Données liées aux achats</strong> : statut d'abonnement (premium) et informations techniques de
+    transaction. <strong>Aucune donnée bancaire n'est collectée ni stockée</strong> (paiement géré par Apple).</li>
+  </ul>
+  <h2>4. Finalités</h2>
+  <ul>
+  <li>Fournir les fonctionnalités de l'application (compte, profils, progression, sauvegarde cloud).</li>
+  <li>Assurer la sécurité, prévenir la fraude et la triche, et maintenir le service.</li>
+  <li>Mesurer l'utilisation du produit (<strong>uniquement avec votre consentement</strong>).</li>
+  <li>Afficher des publicités <strong>non personnalisées</strong> (voir section 7).</li>
+  <li>Gérer les abonnements et la restauration des achats.</li>
+  <li>Envoyer des notifications locales si vous les activez.</li>
+  </ul>
+  <h2>5. Bases légales (RGPD art. 6)</h2>
+  <ul>
+  <li><strong>Exécution du contrat</strong> : fourniture du service OMNIS (compte, progression, abonnements).</li>
+  <li><strong>Intérêt légitime</strong> : sécurité, prévention des abus/triche, diagnostic technique.</li>
+  <li><strong>Consentement</strong> : mesure d'audience (analytics) et publicité, recueillis de façon distincte et
+    <strong>retirables à tout moment</strong> (voir section 9).</li>
+  <li><strong>Obligations légales</strong>, le cas échéant.</li>
+  </ul>
+  <h2>6. Mineurs</h2>
+  <p>Conformément au RGPD (art. 8), un enfant de <strong>moins de 16 ans</strong> ne peut utiliser OMNIS qu'avec
+  l'accord d'un parent ou responsable légal :</p>
+  <ol>
+  <li>À l'inscription, l'enfant indique l'adresse e-mail d'un parent.</li>
+  <li>Le parent reçoit un e-mail avec un lien personnel. Il peut <strong>accepter</strong> ou <strong>refuser</strong>.</li>
+  <li>Tant que le parent n'a pas accepté, l'enfant n'accède qu'au didacticiel.</li>
+  <li>En cas de <strong>refus</strong>, ou <strong>sans réponse sous 30 jours</strong>, le compte et toutes ses données sont
+     supprimés automatiquement.</li>
+  </ol>
+  <p>Pour un enfant sans adresse e-mail, le lien de réinitialisation du mot de passe est envoyé à
+  l'adresse du parent.</p>
+  <p>Pour les moins de 16 ans et pour tous les profils enfants, la <strong>mesure d'audience est désactivée</strong> et
+  aucune publicité personnalisée ni aucun profilage n'est appliqué (voir section 7). Les profils
+  enfants d'un compte famille relèvent de la responsabilité du titulaire adulte du compte. Si vous estimez qu'un enfant nous
+  a transmis des données sans l'encadrement d'un responsable légal, contactez-nous à
+  <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a> pour suppression.</p>
+  <h2>7. Publicité et suivi</h2>
+  <ul>
+  <li><strong>Aucune publicité personnalisée.</strong> Toutes les annonces diffusées sont <strong>non personnalisées</strong>
+    (NPA), côté client comme côté serveur (signal « public sensible » / <em>under age of consent</em>
+    appliqué aux requêtes publicitaires).</li>
+  <li><strong>Aucun suivi publicitaire (tracking) ni utilisation de l'IDFA</strong> : l'application <strong>ne déclenche
+    pas</strong> la fenêtre App Tracking Transparency (ATT).</li>
+  <li><strong>Contenu filtré</strong> : les annonces sont limitées à un niveau de contenu adapté (équivalent
+    « accord parental »).</li>
+  <li><strong>Espace économique européen / Royaume-Uni</strong> : un écran de consentement certifié (CMP) est
+    présenté avant toute diffusion d'annonce, conformément aux exigences applicables.</li>
+  </ul>
+  <h2>8. Sous-traitants</h2>
+  <div class="tableau"><table>
+  <thead>
+  <tr>
+  <th>Sous-traitant</th>
+  <th>Rôle</th>
+  <th>Données concernées</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+  <td><strong>Google LLC</strong> (Firebase, AdMob, UMP, Google Sign-In)</td>
+  <td>Authentification, base de données, stockage, fonctions serveur, mesure d'audience (si consentie), rapports de plantage, publicité non personnalisée</td>
+  <td>Compte, profils, progression, technique, publicité</td>
+  </tr>
+  <tr>
+  <td><strong>Apple Inc.</strong> (App Store / StoreKit, Sign in with Apple, notifications)</td>
+  <td>Achats intégrés, connexion Apple, notifications push</td>
+  <td>Compte, abonnements</td>
+  </tr>
+  <tr>
+  <td><strong>RevenueCat, Inc.</strong></td>
+  <td>Gestion des abonnements</td>
+  <td>Identifiant + statut d'abonnement</td>
+  </tr>
+  <tr>
+  <td><strong>Sendinblue SAS (Brevo)</strong>, France</td>
+  <td>Envoi des e-mails au parent (demande d'accord, mot de passe oublié d'un enfant sans e-mail)</td>
+  <td>Adresse e-mail du parent, prénom de l'enfant, langue</td>
+  </tr>
+  </tbody>
+  </table></div>
+  <p>Chaque prestataire agit selon ses propres conditions et politiques de confidentialité.</p>
+  <h2>9. Vos droits</h2>
+  <p>Conformément au RGPD, vous disposez des droits d'<strong>accès</strong>, de <strong>rectification</strong>, d'<strong>effacement</strong>,
+  d'<strong>opposition</strong>, de <strong>limitation</strong>, de <strong>portabilité</strong>, et du droit de <strong>retirer votre
+  consentement</strong> à tout moment.</p>
+  <ul>
+  <li><strong>Retrait du consentement</strong> (mesure d'audience / publicité) : directement dans
+    l'application, <strong>Réglages → Confidentialité</strong>.</li>
+  <li><strong>Accès / portabilité</strong> : export de vos données disponible dans l'application
+    (<strong>Réglages → Mes données</strong>).</li>
+  <li><strong>Effacement</strong> : suppression du compte disponible dans l'application (voir section 11).</li>
+  <li><strong>Autres demandes</strong> : par e-mail à <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a> (réponse sous 1 mois maximum).</li>
+  </ul>
+  <p>Vous pouvez introduire une réclamation auprès de l'autorité de contrôle compétente — en Belgique, l'<strong>Autorité de protection des données</strong>
+  (<a href="https://www.autoriteprotectiondonnees.be">www.autoriteprotectiondonnees.be</a>), ou celle de votre pays de résidence dans l'Union européenne
+  (en France, la <strong>CNIL</strong>, <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+  <h2>10. Durées de conservation</h2>
+  <ul>
+  <li><strong>Compte</strong> : supprimé après <strong>36 mois d'inactivité</strong> (sauf abonnement actif).</li>
+  <li><strong>Classement hebdomadaire</strong> : conservé <strong>12 semaines</strong> glissantes.</li>
+  <li><strong>Historique d'abonnement</strong> : conservé <strong>24 mois</strong> après la fin de l'abonnement.</li>
+  <li><strong>Jeux à plusieurs</strong> : une partie est effacée dans les <strong>2 jours</strong>. Le dernier duel enregistré est
+    remplacé au duel suivant, et effacé après <strong>6 mois</strong> sans nouveau duel.</li>
+  <li><strong>Données techniques de session</strong> (jetons de cours, compteurs anti-abus) : quelques heures à
+    quelques jours (purge automatique).</li>
+  <li><strong>Journaux de plantage</strong> : environ <strong>90 jours</strong>.</li>
+  <li><strong>Demande d'accord parental sans réponse</strong> : le compte de l'enfant est supprimé après <strong>30 jours</strong> ;
+    le lien envoyé au parent expire au même moment.</li>
+  </ul>
+  <p>Les données peuvent être conservées au-delà si une obligation légale l'impose.</p>
+  <h2>11. Suppression de compte</h2>
+  <p>Une fonctionnalité de <strong>suppression de compte</strong> est disponible dans l'application
+  (<strong>Réglages → Supprimer mon compte</strong>). Elle entraîne la suppression du compte, de l'identité
+  d'authentification et des données associées (côté serveur et caches locaux), sous réserve des
+  obligations légales de conservation.</p>
+  <h2>12. Sécurité</h2>
+  <p>Les données transitent et sont stockées de manière chiffrée via l'infrastructure Firebase de Google.
+  L'accès est restreint par des règles d'autorisation serveur, des opérations sensibles exécutées
+  côté serveur, et une attestation d'intégrité de l'application. Aucune donnée bancaire n'est stockée.</p>
+  <h2>13. Transferts hors Union européenne</h2>
+  <p>Certains sous-traitants (Google, Apple, RevenueCat) traitent des données aux <strong>États-Unis</strong>. Ces
+  transferts sont encadrés par des garanties appropriées : adhésion au <strong>EU-US Data Privacy
+  Framework</strong> (Google, Apple) et/ou <strong>clauses contractuelles types</strong> de la Commission européenne.</p>
+  <h2>14. Contact</h2>
+  <ul>
+  <li>Email : <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></li>
+  <li>Adresse : Avenue du Camp 78, 5100 Jambes, Belgique</li>
+  </ul>
+  <h2>15. Évolution de la politique</h2>
+  <p>Cette politique peut être mise à jour. En cas de changement important, une nouvelle acceptation
+  pourra vous être demandée dans l'application. La version applicable est indiquée en tête de document.</p>
 
-  <h2>5. Durée de conservation</h2>
-  <p>Vos données sont conservées tant que votre compte est actif. Vous pouvez supprimer votre compte à tout moment depuis les paramètres de l'application, ce qui entraîne la suppression de toutes vos données dans un délai de 30 jours.</p>
-
-  <h2>6. Vos droits (RGPD)</h2>
-  <p>Vous disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données. Pour exercer ces droits, contactez-nous à : <a href="mailto:[EMAIL DE SUPPORT]">[EMAIL DE SUPPORT]</a></p>
-
-  <h2>7. Mineurs</h2>
-  <p>L'application peut être utilisée par des mineurs sous contrôle parental. Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 13 ans sans le consentement des parents.</p>
-
-  <h2>8. Cookies et traceurs</h2>
-  <p>L'application utilise des identifiants publicitaires uniquement avec votre consentement explicite (ATT — App Tracking Transparency).</p>
-
-  <h2>9. Contact</h2>
-  <p><a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></p>
+  <footer><a href="terms.html">Conditions générales d&#x27;utilisation</a> <a href="legal.html">Mentions légales</a></footer>
 </body>
 </html>

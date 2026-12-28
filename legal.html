@@ -5,34 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mentions légales — OMNIS</title>
   <style>
-    body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.6; }
-    h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; }
-    p { margin: 12px 0; } a { color: #007AFF; }
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px 40px; color: #1a1a1a; background: #fff; line-height: 1.6; }
+    h1 { font-size: 28px; line-height: 1.25; margin-bottom: 4px; }
+    h2 { font-size: 20px; line-height: 1.3; margin-top: 36px; }
+    p, ul, ol { margin: 12px 0; }
+    li { margin: 6px 0; }
+    a { color: #b45f10; }
+    .date { color: #666; margin-top: 0; }
+    .tableau { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { border-bottom: 1px solid #ddd; padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 15px; }
+    footer a { margin-right: 18px; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #eee; background: #0b1018; }
+      a { color: #f4982f; }
+      .date { color: #aaa; }
+      th, td, footer { border-color: #333; }
+    }
   </style>
 </head>
 <body>
   <h1>Mentions légales</h1>
+  <p class="date">Dernière mise à jour : 28 décembre 2026</p>
 
-  <h2>Éditeur de l'application</h2>
-  <p>
-    <strong>Omnis</strong><br>
-    [Forme juridique : ex. Auto-entrepreneur / SAS / SARL]<br>
-    [ADRESSE COMPLÈTE]<br>
-    [NUMÉRO SIRET si applicable]<br>
-    Email : <a href="mailto:[EMAIL DE CONTACT]">[EMAIL DE CONTACT]</a>
-  </p>
+  <h2>1. Éditeur de l'application</h2>
+  <ul>
+  <li>Nom : Antoine Léonard, sous le nom commercial « Omnis »</li>
+  <li>Statut juridique : Entreprise individuelle (personne physique), indépendant à titre complémentaire — Belgique</li>
+  <li>Adresse : Avenue du Camp 78, 5100 Jambes, Belgique</li>
+  <li>Numéro d'entreprise (BCE) : 1047.018.493</li>
+  <li>Responsable de la publication : Antoine Léonard</li>
+  <li>Contact : <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></li>
+  </ul>
+  <h2>2. Hébergement des données</h2>
+  <p>L'application s'appuie sur l'infrastructure cloud <strong>Google Firebase</strong> (Google LLC, 1600 Amphitheatre
+  Parkway, Mountain View, CA 94043, États-Unis), incluant l'authentification, la base de données, le
+  stockage et les fonctions serveur. Voir la Politique de confidentialité pour le détail des
+  sous-traitants et des transferts.</p>
+  <h2>3. Contact support</h2>
+  <ul>
+  <li>Email support : <a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></li>
+  </ul>
+  <h2>4. Propriété intellectuelle</h2>
+  <p>L'ensemble des éléments de l'application OMNIS (textes, graphismes, logos, illustrations, code,
+  architecture fonctionnelle, mécaniques pédagogiques) est protégé par les lois en vigueur sur la
+  propriété intellectuelle. Toute reproduction, représentation, modification, publication ou
+  transmission, totale ou partielle, sans autorisation préalable écrite de l'éditeur, est interdite.</p>
+  <h2>5. Limitation de responsabilité</h2>
+  <p>L'éditeur met tout en œuvre pour fournir un service fiable, mais ne peut garantir l'absence
+  d'erreurs, d'indisponibilité ou d'interruption. L'utilisateur reconnaît utiliser les services sous
+  sa responsabilité.</p>
+  <h2>6. Données personnelles</h2>
+  <p>Les modalités de collecte et de traitement des données personnelles sont détaillées dans la
+  <strong>Politique de confidentialité</strong>, accessible depuis l'application.</p>
+  <h2>7. Droit applicable</h2>
+  <p>Les présentes mentions légales sont régies par le <strong>droit belge</strong>.</p>
 
-  <h2>Hébergement des données</h2>
-  <p>
-    Les données de l'application sont hébergées par :<br>
-    <strong>Google Firebase</strong> — Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
-    Serveurs : europe-west (Union Européenne)
-  </p>
-
-  <h2>Directeur de la publication</h2>
-  <p>Antoine Léonard</p>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:omnisapp2026@gmail.com">omnisapp2026@gmail.com</a></p>
+  <footer><a href="privacy.html">Politique de confidentialité</a> <a href="terms.html">Conditions générales d&#x27;utilisation</a></footer>
 </body>
 </html>
